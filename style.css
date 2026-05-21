@@ -1,0 +1,240 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    color: white;
+    padding: 12px 25px;
+}
+
+.navbar nav a,
+.navbar nav button {
+    margin-left: 10px;
+    text-decoration: none;
+    color: white;
+    background: orange;
+    padding: 7px 12px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.navbar nav a:hover,
+.navbar nav button:hover {
+    background: #ff9800;
+}
+
+/* HERO */
+.hero {
+    height: 75vh;
+    background: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200")
+    center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text {
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+.hero button {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* MENU */
+.menu {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 220px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* ABOUT */
+.about {
+    background: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* CONTACT */
+.contact {
+    padding: 40px 20px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-text {
+    max-width: 350px;
+}
+
+.contact-img img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+.social a {
+    display: inline-block;
+    margin-right: 10px;
+    text-decoration: none;
+    color: orange;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* POPUP */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.7);
+
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 280px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.popup-content input {
+    padding: 8px;
+}
+
+.popup-content button {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.close {
+    text-align: right;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* TABLET RESPONSIVE */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar nav {
+        margin-top: 10px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 45%;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 480px) {
+
+    .navbar nav a,
+    .navbar nav button {
+        display: block;
+        margin: 6px 0;
+    }
+
+    .hero-text {
+        width: 80%;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .card img {
+        height: 200px;
+    }
+
+    .contact-img img {
+        width: 90%;
+    }
+}
